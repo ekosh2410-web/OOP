@@ -1,0 +1,37 @@
+a=89
+b=90
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+a=79//10
+print("79//10=",a)
+a=79%10
+print("79%10=",a)
+
+i = 1
+while i <= 5:
+    print("while циклі, i =", i)
+    i += 1
+for i in range(5, 0, -1):
+    print("Кері санау:", i)
+
+my_list = [1, -3, 5, 7, -9]
+reversed_list = my_list[::-1]
+print("Кері тәртіптегі тізім:", reversed_list)
+
+def list_sort(lst):
+    return sorted(lst, key=abs, reverse=True)
+
+numbers = [3, -10, 5, -2, 8]
+sorted_numbers = list_sort(numbers)
+print("Абсолют мәні бойынша сұрыпталған:", sorted_numbers)
+
+def change(lst):
+    lst[0], lst[-1] = lst[-1], lst[0]
+    return lst
+
+
+my_list = [10, 20, 30, 40]
+new_list = change(my_list)
+print("Жаңартылған тізім:", new_list)
